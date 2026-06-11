@@ -1,0 +1,6 @@
+{
+  "name": "QQ Protocol",
+  "description": "Crowdsourced offline QR sticker marketing platform for Latvia. Securely deploy physical QR codes, clean up corrupted nodes, and earn QQ coins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
